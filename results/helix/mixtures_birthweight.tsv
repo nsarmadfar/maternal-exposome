@@ -1,0 +1,9 @@
+mixture	chemicals	grams_per_quartile	se	ci_low	ci_high	p
+PFAS	5	-29.13	17.82	-64.05	5.784	0.102
+OP pesticides	4	16.74	15.35	-13.35	46.83	0.2756
+PBDE	2	13.31	13.66	-13.47	40.08	0.33
+Phthalates	10	11.59	21.96	-31.46	54.63	0.5978
+Phenols	7	7.803	22.33	-35.96	51.57	0.7268
+Organochlorines	8	-8.697	25.03	-57.76	40.36	0.7282
+all chemicals	45	15.01	55.27	-93.33	123.3	0.786
+Metals	9	5.943	31.26	-55.32	67.21	0.8492
