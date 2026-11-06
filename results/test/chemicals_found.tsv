@@ -1,0 +1,45 @@
+label	class	feature_id	rt	ppm	supporting_ions	isomers	detected_study
+1-hydroxypyrene	PAH metabolite	F00455	14.167	0.74		False	0.641
+PFDA	PFAS	F01888	16.295	-0.43		False	0.93
+PFHxS	PFAS	F01847	10.251	0.66	[M+FA-H]-	False	0.976
+PFNA	PFAS	F01498	8.736	-0.8		False	0.931
+PFOA	PFAS	F00550	7.2	0.93	[M+FA-H]-	False	0.977
+PFOS	PFAS	F00808	16.241	-1.58		False	0.985
+PFUnDA	PFAS	F02290	16.714	0.43		False	0.695
+caffeine	diet	F01038	19.311	1.89	[M+NH4]+ ; [M+Na]+	False	0.961
+paraxanthine | theobromine (RT 13.6)	diet	F00976	13.59	0.54	[M+NH4]+ ; [M+Na]+	True	0.973
+paraxanthine | theobromine (RT 4.2)	diet	F00892	4.199	2.58		True	0.935
+acetaminophen	drug	F01090	9.398	0.56		False	0.307
+carnitine	endogenous	F01648	14.035	2.65	[M+NH4]+ ; [M+Na]+	False	1.0
+cortisol	endogenous	F01701	6.352	0.11	[M+H]+ 13C ; [M+NH4]+	False	1.0
+creatinine	endogenous	F00496	7.242	-0.42	[M+NH4]+ ; [M+Na]+	False	1.0
+estriol	endogenous	F01092	5.812	1.26	[M+FA-H]- ; [M-H]- 13C	False	1.0
+hippuric acid	endogenous	F01607	4.965	1.59	[M+FA-H]- ; [M-H]- 13C	False	0.998
+kynurenine	endogenous	F00918	10.355	-1.72	[M+H]+ 13C ; [M+NH4]+ ; [M+Na]+	False	1.0
+palmitic acid	endogenous	F01424	5.176	-1.23	[M+FA-H]-	False	1.0
+progesterone	endogenous	F00093	13.995	0.01	[M+H]+ 13C ; [M+NH4]+ ; [M+Na]+	False	1.0
+tryptophan	endogenous	F02492	2.548	1.49	[M+Na]+	False	1.0
+uric acid	endogenous	F02061	14.631	0.46	[M+FA-H]-	False	1.0
+DPhP	flame retardant	F01509	5.102	1.93		False	0.556
+TPhP	flame retardant	F00078	12.487	0.42		False	0.401
+HCB	organochlorine	F01852	25.148	-0.1	[M]+. 37Cl	False	0.964
+PCB-138 | PCB-153 (RT 29.8)	organochlorine	F01124	29.79	-0.86	[M]+. 37Cl	True	0.907
+PCB-138 | PCB-153 (RT 6.5)	organochlorine	F02434	6.479	-1.31	[M]+. 37Cl	True	0.952
+PCB-180	organochlorine	F00456	16.467	0.29	[M]+. 37Cl	False	0.909
+beta-HCH	organochlorine	F00447	5.334	0.01	[M]+. 37Cl	False	0.683
+p,p'-DDE	organochlorine	F00451	9.617	-1.4	[M]+. 37Cl	False	0.959
+2,4-D	pesticide	F01004	4.511	0.67		False	0.497
+TCPy	pesticide	F01990	14.689	1.79	[M-H]- 37Cl	False	0.794
+chlorpyrifos	pesticide	F01261	13.849	1.74	[M+H]+ 37Cl	False	0.649
+imidacloprid	pesticide	F02538	13.649	0.75		False	0.381
+BPA	phenol	F00821	13.908	-1.25	[M+FA-H]-	False	0.693
+BPS	phenol	F00731	10.398	-1.74		False	0.405
+methylparaben	phenol	F00475	18.138	-1.84		False	0.829
+propylparaben	phenol	F01860	18.014	-1.22		False	0.743
+triclosan	phenol	F00116	17.706	0.95	[M-H]- 37Cl	False	0.541
+MBzP	phthalate	F01533	10.616	1.17	[M+FA-H]-	False	0.907
+MEHP	phthalate	F02487	2.652	0.1		False	0.925
+MEP	phthalate	F02169	14.113	-1.15	[M+FA-H]-	False	0.959
+MnBP	phthalate	F02410	15.311	0.85	[M+FA-H]-	False	0.943
+3-hydroxycotinine	tobacco	F00041	14.285	-0.59		False	0.338
+cotinine	tobacco	F00371	19.986	0.34		False	0.345

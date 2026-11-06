@@ -1,0 +1,66 @@
+mixture	chemical	coefficient	weight	direction
+PFAS	PFDA	0.1195	0.2148	positive
+PFAS	PFHxS	-0.1442	1	negative
+PFAS	PFNA	0.05101	0.09168	positive
+PFAS	PFOA	0.07182	0.1291	positive
+PFAS	PFOS	0.282	0.5067	positive
+PFAS	PFUnDA	0.03213	0.05774	positive
+diet	caffeine	-0.03902	0.5415	negative
+diet	paraxanthine | theobromine (RT 13.6)	-0.03304	0.4585	negative
+diet	paraxanthine | theobromine (RT 4.2)	0.04507	1	positive
+flame retardant	DPhP	-0.05856	1	negative
+flame retardant	TPhP	0.01989	1	positive
+organochlorine	HCB	0.1116	0.4456	positive
+organochlorine	PCB-138 | PCB-153 (RT 29.8)	0.08237	0.3288	positive
+organochlorine	PCB-138 | PCB-153 (RT 6.5)	-0.1564	0.7316	negative
+organochlorine	PCB-180	0.01117	0.04459	positive
+organochlorine	beta-HCH	-0.05736	0.2684	negative
+organochlorine	p,p'-DDE	0.04535	0.181	positive
+pesticide	2,4-D	0.06496	0.1269	positive
+pesticide	TCPy	0.09929	0.194	positive
+pesticide	chlorpyrifos	0.2535	0.4952	positive
+pesticide	imidacloprid	0.09413	0.1839	positive
+phenol	BPA	-0.02449	0.1875	negative
+phenol	BPS	0.09479	0.9625	positive
+phenol	methylparaben	0.003694	0.03751	positive
+phenol	propylparaben	-0.02199	0.1684	negative
+phenol	triclosan	-0.0841	0.6441	negative
+phthalate	MBzP	-0.05004	0.32	negative
+phthalate	MEHP	0.02381	0.9777	positive
+phthalate	MEP	0.0005426	0.02228	positive
+phthalate	MnBP	-0.1063	0.68	negative
+tobacco	3-hydroxycotinine	0.4373	1	positive
+tobacco	cotinine	-0.4222	1	negative
+all exogenous chemicals	1-hydroxypyrene	0.04265	0.02094	positive
+all exogenous chemicals	PFDA	0.1415	0.06947	positive
+all exogenous chemicals	PFHxS	-0.1102	0.09422	negative
+all exogenous chemicals	PFNA	0.02456	0.01206	positive
+all exogenous chemicals	PFOA	0.05359	0.02632	positive
+all exogenous chemicals	PFOS	0.3096	0.152	positive
+all exogenous chemicals	PFUnDA	0.03148	0.01546	positive
+all exogenous chemicals	caffeine	-0.06051	0.05171	negative
+all exogenous chemicals	paraxanthine | theobromine (RT 13.6)	-0.06085	0.05201	negative
+all exogenous chemicals	paraxanthine | theobromine (RT 4.2)	0.04465	0.02193	positive
+all exogenous chemicals	DPhP	-0.0572	0.04889	negative
+all exogenous chemicals	TPhP	0.07948	0.03903	positive
+all exogenous chemicals	HCB	0.06296	0.03092	positive
+all exogenous chemicals	PCB-138 | PCB-153 (RT 29.8)	0.05511	0.02707	positive
+all exogenous chemicals	PCB-138 | PCB-153 (RT 6.5)	-0.1046	0.08944	negative
+all exogenous chemicals	PCB-180	-0.0001289	0.0001102	negative
+all exogenous chemicals	beta-HCH	-0.06531	0.05582	negative
+all exogenous chemicals	p,p'-DDE	0.1061	0.05211	positive
+all exogenous chemicals	2,4-D	0.05006	0.02459	positive
+all exogenous chemicals	TCPy	0.1005	0.04933	positive
+all exogenous chemicals	chlorpyrifos	0.2644	0.1299	positive
+all exogenous chemicals	imidacloprid	0.07161	0.03517	positive
+all exogenous chemicals	BPA	-0.001391	0.001189	negative
+all exogenous chemicals	BPS	0.1404	0.06895	positive
+all exogenous chemicals	methylparaben	0.03244	0.01593	positive
+all exogenous chemicals	propylparaben	-0.01441	0.01231	negative
+all exogenous chemicals	triclosan	-0.09146	0.07816	negative
+all exogenous chemicals	MBzP	-0.05518	0.04716	negative
+all exogenous chemicals	MEHP	0.01742	0.008553	positive
+all exogenous chemicals	MEP	-0.001286	0.001099	negative
+all exogenous chemicals	MnBP	-0.1425	0.1218	negative
+all exogenous chemicals	3-hydroxycotinine	0.4078	0.2003	positive
+all exogenous chemicals	cotinine	-0.405	0.3461	negative

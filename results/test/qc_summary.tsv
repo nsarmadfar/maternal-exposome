@@ -1,0 +1,8 @@
+item	value
+features	2562
+removed: rarely detected	135
+removed: not in QCs	69
+removed: QC CV too high	135
+kept	2223
+median QC CV before	0.266
+median QC CV after	0.051
