@@ -1,0 +1,10 @@
+# downloaded and simulated input data (re-created by the pipeline)
+data/
+
+# large intermediate output (re-created by the pipeline)
+results/test/preprocessed.tsv.gz
+results/test/detected.tsv.gz
+
+__pycache__/
+.DS_Store
+*.log

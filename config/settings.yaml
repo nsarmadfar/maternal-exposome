@@ -1,0 +1,19 @@
+# Thresholds used by the pipeline. Changing them here changes every step.
+
+# Feature filtering and QC
+min_detection_study: 0.20   # a feature must be seen in at least this share of study samples
+min_detection_qc: 0.50      # ... and in at least this share of QC injections, or drift cannot be fitted
+max_qc_cv: 0.30             # relative standard deviation in the pooled QCs after drift correction
+lowess_frac: 0.6            # share of a batch's QCs used for each point of the drift curve
+
+# Annotation
+ppm_tolerance: 5            # m/z window for matching a feature to a chemical
+group_rt_window: 0.05       # minutes; ions of one molecule elute together
+group_min_correlation: 0.6  # ... and go up and down together across samples
+
+# Association scan
+covariates: [maternal_age, maternal_bmi, smoking]
+fdr: 0.05
+
+# Mixtures
+quantiles: 4                # quartiles for quantile g-computation

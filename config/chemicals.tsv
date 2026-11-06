@@ -1,0 +1,47 @@
+name	formula	class	platform
+PFOS	C8HF17O3S	PFAS	LC-
+PFOA	C8HF15O2	PFAS	LC-
+PFHxS	C6HF13O3S	PFAS	LC-
+PFNA	C9HF17O2	PFAS	LC-
+PFDA	C10HF19O2	PFAS	LC-
+PFUnDA	C11HF21O2	PFAS	LC-
+HCB	C6Cl6	organochlorine	GC
+beta-HCH	C6H6Cl6	organochlorine	GC
+p,p'-DDE	C14H8Cl4	organochlorine	GC
+PCB-138	C12H4Cl6	organochlorine	GC
+PCB-153	C12H4Cl6	organochlorine	GC
+PCB-180	C12H3Cl7	organochlorine	GC
+chlorpyrifos	C9H11Cl3NO3PS	pesticide	LC+
+TCPy	C5H2Cl3NO	pesticide	LC-
+atrazine	C8H14ClN5	pesticide	LC+
+2,4-D	C8H6Cl2O3	pesticide	LC-
+imidacloprid	C9H10ClN5O2	pesticide	LC+
+MEHP	C16H22O4	phthalate	LC-
+MnBP	C12H14O4	phthalate	LC-
+MEP	C10H10O4	phthalate	LC-
+MBzP	C15H12O4	phthalate	LC-
+BPA	C15H16O2	phenol	LC-
+BPS	C12H10O4S	phenol	LC-
+triclosan	C12H7Cl3O2	phenol	LC-
+methylparaben	C8H8O3	phenol	LC-
+propylparaben	C10H12O3	phenol	LC-
+TPhP	C18H15O4P	flame retardant	LC+
+DPhP	C12H11O4P	flame retardant	LC-
+1-hydroxypyrene	C16H10O	PAH metabolite	LC-
+cotinine	C10H12N2O	tobacco	LC+
+3-hydroxycotinine	C10H12N2O2	tobacco	LC+
+caffeine	C8H10N4O2	diet	LC+
+paraxanthine	C7H8N4O2	diet	LC+
+theobromine	C7H8N4O2	diet	LC+
+acetaminophen	C8H9NO2	drug	LC+
+ibuprofen	C13H18O2	drug	LC-
+cortisol	C21H30O5	endogenous	LC+
+progesterone	C21H30O2	endogenous	LC+
+estriol	C18H24O3	endogenous	LC-
+tryptophan	C11H12N2O2	endogenous	LC+
+kynurenine	C10H12N2O3	endogenous	LC+
+creatinine	C4H7N3O	endogenous	LC+
+carnitine	C7H15NO3	endogenous	LC+
+uric acid	C5H4N4O3	endogenous	LC-
+hippuric acid	C9H9NO3	endogenous	LC-
+palmitic acid	C16H32O2	endogenous	LC-
