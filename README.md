@@ -2,13 +2,17 @@
 
 Looking for chemicals in a mother's blood during pregnancy that are linked to disease in her child: from an untargeted LC/GC-HRMS feature table to a list of candidate chemicals and mixture effects.
 
+## How this project was made
+
+I made this project with the help of Claude, an AI assistant from Anthropic. I chose the question. Claude designed the analysis, wrote the code and the tests, and wrote the first version of this README. I read the results and figures, checked whether they made biological sense, and asked for changes when something looked wrong. When this README says "I", it means this shared work, but the code and most of the analysis choices are Claude's.
+
 ## Why
 
 Most childhood cancers have no known cause. One idea is that part of the risk is set before birth, by what the mother was exposed to during pregnancy and what reached the foetus. Birth cohorts that stored maternal blood make it possible to test that years later: when some of the children have developed cancer, their mothers' samples can be measured together with matched controls and compared.
 
 Untargeted high-resolution mass spectrometry (HRMS) is the obvious tool, because nobody knows in advance which chemicals to look for. It measures thousands of features in each sample, and most of the work is in the analysis: separating real signal from instrument drift, working out which features are which chemical, testing thousands of them without drowning in false positives, and dealing with the fact that people are never exposed to one chemical at a time.
 
-This repository is my attempt at that analysis chain, written from scratch so I understand every step. I tested it on a simulated study where I know the right answer, and then ran the statistical part on real pregnancy exposure data from the HELIX project.
+This repository is an attempt at that analysis chain, written from scratch so that every step can be followed. I tested it on a simulated study where I know the right answer, and then ran the statistical part on real pregnancy exposure data from the HELIX project.
 
 ## Questions
 
@@ -45,7 +49,7 @@ feature table (LC-HRMS ESI+/ESI-, GC-HRMS)   sample sheet (matched sets, covaria
 
 The matched design does a lot of the work. Each case has two controls from the same cohort, of the same sex and born in the same year, and conditional logistic regression compares mothers only within their own set. Anything that differs between cohorts (countries, sampling years, storage time) cannot create an association this way.
 
-I wrote the conditional logistic regression myself (Newton-Raphson on the conditional likelihood, in `scripts/stats.py`). It gives the same coefficients and standard errors as statsmodels' ConditionalLogit to three decimals, but the full scan with statsmodels had not finished after ten minutes, and this version takes a few seconds. With one case per set the likelihood is short enough to write out.
+The conditional logistic regression is written out in the code (Newton-Raphson on the conditional likelihood, in `scripts/stats.py`). It gives the same coefficients and standard errors as statsmodels' ConditionalLogit to three decimals, but the full scan with statsmodels had not finished after ten minutes, and this version takes a few seconds. With one case per set the likelihood is short enough to write out.
 
 ### Testing on simulated data first
 
